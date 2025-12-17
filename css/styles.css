@@ -1,0 +1,143 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    image.png    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.7;
+
+    max-width: 900px;
+    margin: auto;
+    padding: 50px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+/* ===== IMAGEN DE PERFIL ===== */
+img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin-bottom: 30px;
+}
+
+/* ===== ENCABEZADO ===== */
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #1f2933;
+}
+
+p strong {
+    font-size: 18px;
+    color: #4b5563;
+}
+
+/* ===== SECCIONES ===== */
+h2 {
+    font-size: 22px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #2563eb;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 6px;
+}
+
+/* ===== TEXTO ===== */
+p {
+    margin-bottom: 15px;
+}
+
+/* ===== LISTAS ===== */
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* ===== ENLACES GENERALES ===== */
+a {
+    text-decoration: none;
+}
+
+/* ===== CONTENEDOR DE BOTONES ===== */
+.botones {
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;                 
+}
+
+/* ===== BOTONES IGUALES ===== */
+.btn {
+    padding: 12px 22px;
+    min-width: 140px;        
+    text-align: center;
+
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 8px;
+
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* Hover */
+.btn:hover {
+    background-color: #1e40af;
+}
+
+/* Click */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    body {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .botones {
+        gap: 25px;
+    }
+
+    footer {
+        background-color: #f2f2f2;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+        font-size: 14px;
+        color: #333;
+        border-top: 2px solid #ccc;
+    }
+    
+    footer a {
+        color: #89379c;
+        text-decoration: none;
+        margin: 0 5px;
+    }
+    
+    footer a:hover {
+        text-decoration: underline;
+    }
+}
