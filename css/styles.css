@@ -46,7 +46,7 @@ h2 {
     font-size: 22px;
     margin-top: 40px;
     margin-bottom: 15px;
-    color: #2563eb;
+    color: #a728a0;
     border-bottom: 2px solid #e5e7eb;
     padding-bottom: 6px;
 }
@@ -83,7 +83,7 @@ a {
     min-width: 140px;        
     text-align: center;
 
-    background-color: #2563eb;
+    background-color:#a728a0;
     color: #ffffff;
     font-weight: bold;
     font-size: 16px;
@@ -95,7 +95,7 @@ a {
 
 /* Hover */
 .btn:hover {
-    background-color: #1e40af;
+    background-color: #a728a0;
 }
 
 /* Click */
@@ -132,7 +132,7 @@ a {
     }
     
     footer a {
-        color: #89379c;
+        color:#a728a0;
         text-decoration: none;
         margin: 0 5px;
     }
@@ -140,4 +140,47 @@ a {
     footer a:hover {
         text-decoration: underline;
     }
+}
+/* ===== FONDO GENERAL ===== */
+body {
+    background: linear-gradient(135deg, #f9f5ff, #eef2ff);
+    padding: 40px 0;
+}
+
+/* ===== TARJETA PRINCIPAL ===== */
+.card {
+    max-width: 900px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== ENCABEZADO ===== */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.perfil {
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid #a855f7;
+    margin-bottom: 15px;
+}
+
+/* ===== TITULOS ===== */
+h2 {
+    color: #a21caf;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #c084fc;
+    margin-top: 6px;
+    border-radius: 2px;
 }
